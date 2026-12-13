@@ -1,54 +1,54 @@
-datum,tema,typ,namn,destilleri,land,region,alder,abv,vinnare,systembolaget,kommentar
-2024-09-13,Introduktion till whisky,whisky,Agitator Blended,Agitator,Sverige,Värmland,,,,https://www.systembolaget.se/produkt/sprit/agitator-40501/,Populär tack vare det låga priset.
-2024-09-13,Introduktion till whisky,whisky,Glenburgie 15,,Skottland,Speyside,15,,,https://www.systembolaget.se/produkt/sprit/glenburgie-91101/,Mycket populär – prisvärd och väl lagrad.
-2024-09-13,Introduktion till whisky,whisky,Tamnavulin,,Skottland,Speyside,,,,https://www.systembolaget.se/produkt/sprit/tamnavulin-37801/,
-2024-09-13,Introduktion till whisky,whisky,Laphroaig Oak Select,,Skottland,Islay,,,,https://www.systembolaget.se/produkt/sprit/laphroaig-42601/,
-2024-11-22,Classic Malts,whisky,Dalwhinnie 15,,Skottland,Highlands,15,,,https://www.systembolaget.se/produkt/sprit/dalwhinnie-57201/,
-2024-11-22,Classic Malts,whisky,Cragganmore 12,,Skottland,Speyside,12,,,https://www.systembolaget.se/produkt/sprit/cragganmore-41301/,
-2024-11-22,Classic Malts,whisky,The Macallan Sherry Oak Cask 12,,Skottland,Speyside,12,,,https://www.systembolaget.se/produkt/sprit/the-macallan-47801/,Mycket populär – men dyrast.
-2024-11-22,Classic Malts,whisky,Oban 14,,Skottland,Highlands,14,,,https://www.systembolaget.se/produkt/sprit/oban-46701/,
-2025-02-15,Islay,whisky,Ardbeg Uigeadail,,Skottland,Islay,,,,https://www.systembolaget.se/produkt/sprit/ardbeg-1040701/,Mycket populär – och finns på Systemet!
-2025-02-15,Islay,whisky,Kilchoman Port Cask Matured,,Skottland,Islay,,,,,Finns inte på Systembolaget.
-2025-02-15,Islay,whisky,Laphroaig Cask Strength 2017,,Skottland,Islay,,,,,Finns inte på Systembolaget.
-2025-02-15,Islay,whisky,Octomore 07.2,Bruichladdich,Skottland,Islay,,,,,Finns inte på Systembolaget.
-2025-03-14,Japan,whisky,Nikka From the Barrel,Nikka,Japan,,,,,https://www.systembolaget.se/produkt/sprit/nikka-55102/,
-2025-03-14,Japan,whisky,Hibiki Japanese Harmony,Suntory,Japan,,,,,,Finns inte på Systembolaget.
-2025-03-14,Japan,whisky,Ichiro's Malt Mizunara Wood,Chichibu,Japan,,,,,https://www.systembolaget.se/produkt/sprit/ichiro-s-malt-4091301/,En god tvåa – och den går att beställa!
-2025-03-14,Japan,whisky,Yamazaki 12,Suntory,Japan,,12,,Vinnare,,Slutsåld på Systembolaget.
-2025-05-09,Irland,whisky,Redbreast 12 Cask Strength,Midleton,Irland,,12,,,https://www.systembolaget.se/produkt/sprit/redbreast-4212801/,
-2025-05-09,Irland,whisky,Connemara Peated 12,Cooley,Irland,,12,,,https://www.systembolaget.se/produkt/sprit/connemara-8495401/,
-2025-05-09,Irland,whisky,Glendalough Double Barrel Cask Strength,,Irland,,,,,https://www.systembolaget.se/produkt/sprit/glendalough-8475901/,
-2025-05-09,Irland,whisky,Fercullen 21 PX Oloroso,Powerscourt,Irland,,21,,Vinnare,https://www.systembolaget.se/produkt/sprit/fercullen-8561601/,
-2025-10-17,Rom,rom,Planteray 20th Anniversary XO,,Barbados,,,,,https://www.systembolaget.se/produkt/sprit/planteray-50901/,
-2025-10-17,Rom,rom,Ron Zacapa XO,,Guatemala,,,,,,Finns inte på Systembolaget.
-2025-10-17,Rom,rom,J. Bally Cuvée Art Déco Nr 1,,Martinique,,,,,https://www.systembolaget.se/produkt/sprit/j-bally-cuvee-9123801/,
-2025-10-17,Rom,rom,Agitator Chestnut Reserve Rum,Agitator,Sverige,,,,Vinnare,https://www.systembolaget.se/produkt/sprit/agitator-8413601/,
-2025-11-21,GlenAllachie,whisky,GlenAllachie 12,,Skottland,Speyside,12,,,https://www.systembolaget.se/produkt/sprit/glenallachie-8180101/,
-2025-11-21,GlenAllachie,whisky,GlenAllachie 15,,Skottland,Speyside,15,,Vinnare,https://www.systembolaget.se/produkt/sprit/glenallachie-8041001/,
-2025-11-21,GlenAllachie,whisky,GlenAllachie 18,,Skottland,Speyside,18,,,https://www.systembolaget.se/produkt/sprit/the-glenallachie-8246301/,
-2025-11-21,GlenAllachie,whisky,GlenAllachie The Octave 14,,Skottland,Speyside,14,,,https://www.systembolaget.se/produkt/sprit/glenallachie-4210301/,
-2026-02-06,Indien,whisky,Kamet Single Malt,,Indien,,,,,https://www.systembolaget.se/produkt/sprit/kamet-5390501/,Populär och prisvärd.
-2026-02-06,Indien,whisky,Rampur Asava,,Indien,,,,,https://www.systembolaget.se/produkt/sprit/rampur-8542501/,Populär och prisvärd.
-2026-02-06,Indien,whisky,Paul John Oloroso Select Cask,,Indien,Goa,,,Vinnare,,Finns inte på Systembolaget.
-2026-02-06,Indien,whisky,Amrut Peated Indian Single Malt,,Indien,,,,,https://www.systembolaget.se/produkt/sprit/amrut-8551601/,Populär och prisvärd.
-2026-03-13,Balvenie,whisky,The Balvenie DoubleWood 12,,Skottland,Speyside,12,,,https://www.systembolaget.se/produkt/sprit/the-balvenie-1047701/,
-2026-03-13,Balvenie,whisky,The Balvenie Caribbean Cask 14,,Skottland,Speyside,14,,,https://www.systembolaget.se/produkt/sprit/the-balvenie-8528801/,
-2026-03-13,Balvenie,whisky,The Balvenie Peat Week 14,,Skottland,Speyside,14,,Vinnare med hänsyn till pris,https://www.systembolaget.se/produkt/sprit/balvenie-422051/,
-2026-03-13,Balvenie,whisky,The Balvenie PortWood 21,,Skottland,Speyside,21,,Vinnare utan hänsyn till pris,https://www.systembolaget.se/produkt/sprit/the-balvenie-5082401/,
-2026-05-08,Gin,gin,Bareksten Botanical Gin,,Norge,,,,,https://www.systembolaget.se/produkt/sprit/bareksten-8254601/,
-2026-05-08,Gin,gin,Hernö Juniper Cask Gin,Hernö,Sverige,Ångermanland,,,,https://www.systembolaget.se/produkt/sprit/herno-3026102/,
-2026-05-08,Gin,gin,Ógin Nature,,,,,,,https://www.systembolaget.se/produkt/sprit/ogin-3230601/,
-2026-05-08,Gin,gin,Smugha Bränneri Sjörök Navy Strength Gin,Smugha Bränneri,,,,,Vinnare,https://www.systembolaget.se/produkt/sprit/smugha-branneri-3245502/,
-2026-05-08,Gin,gin,Le Tribute Gin,,Spanien,,,,,https://www.systembolaget.se/produkt/sprit/le-tribute-gin-5160001/,
-2026-09-18,Campbeltown,whisky,Kilkerran 12,Glengyle,Skottland,Campbeltown,12,46,,,"Frisk och balanserad, lätt rökig. 70 % bourbonfat, 30 % sherryfat."
-2026-09-18,Campbeltown,whisky,Springbank 15,Springbank,Skottland,Campbeltown,15,46,Vinnare,,"Mörka frukter, kola, läder och den berömda ”Springbank-funken”."
-2026-09-18,Campbeltown,whisky,Glen Scotia Victoriana,Glen Scotia,Skottland,Campbeltown,,54.2,,,"Fatstyrka, slutlagrad på hårt kolade ekfat. Crème brûlée och saltkaramell."
-2026-09-18,Campbeltown,whisky,Longrow Peated,Springbank,Skottland,Campbeltown,,46,,,Kraftfull lägereld – men krämig och balanserad i munnen.
-2026-10-16,Islay,whisky,Elements of Islay Bourbon Cask,Elixir Distillers,Skottland,Islay,,54.5,,,Blended malt från flera Islay-destillerier.
-2026-10-16,Islay,whisky,Finlaggan Batch Strength,The Vintage Malt Whisky Co.,Skottland,Islay,,50,,,Single malt från ett hemligt Islay-destilleri.
-2026-10-16,Islay,whisky,Elements of Islay Sherry Cask,Elixir Distillers,Skottland,Islay,,54.5,,,
-2026-10-16,Islay,whisky,Elements of Islay Fireside,Elixir Distillers,Skottland,Islay,,54.5,Vinnare,,
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Solera Batch 04,High Coast,Sverige,Ångermanland,,52.5,,,
-2026-11-20,High Coast (besök från destilleriet),whisky,The Great High Coast,High Coast,Sverige,Ångermanland,8,50.3,Vinnare,,"Orökt, lagrad hela tiden på 1st fill olorosofat."
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast 15 Special Release 2026,High Coast,Sverige,Ångermanland,15,51.5,,,"Rökig, nio first fill-bourbonfat från Heaven Hill och Maker's Mark."
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Mountains 01,High Coast,Sverige,Ångermanland,,51,,,PX-sherry- och bourbonfat.
+datum,tema,typ,namn,destilleri,land,region,alder,abv,vinnare,pris,volym,systembolaget,kommentar
+2024-09-13,Introduktion till whisky,whisky,Agitator Blended,Agitator,Sverige,Värmland,,40,,288,700,https://www.systembolaget.se/produkt/sprit/agitator-40501/,Populär tack vare det låga priset.
+2024-09-13,Introduktion till whisky,whisky,Glenburgie 15,,Skottland,Speyside,15,40,,469,700,https://www.systembolaget.se/produkt/sprit/glenburgie-91101/,Mycket populär – prisvärd och väl lagrad.
+2024-09-13,Introduktion till whisky,whisky,Tamnavulin,,Skottland,Speyside,,40,,335,700,https://www.systembolaget.se/produkt/sprit/tamnavulin-37801/,
+2024-09-13,Introduktion till whisky,whisky,Laphroaig Oak Select,,Skottland,Islay,,40,,399,700,https://www.systembolaget.se/produkt/sprit/laphroaig-42601/,
+2024-11-22,Classic Malts,whisky,Dalwhinnie 15,,Skottland,Highlands,15,43,,543,700,https://www.systembolaget.se/produkt/sprit/dalwhinnie-57201/,
+2024-11-22,Classic Malts,whisky,Cragganmore 12,,Skottland,Speyside,12,40,,455,700,https://www.systembolaget.se/produkt/sprit/cragganmore-41301/,
+2024-11-22,Classic Malts,whisky,The Macallan Sherry Oak Cask 12,,Skottland,Speyside,12,40,,809,700,https://www.systembolaget.se/produkt/sprit/the-macallan-47801/,Mycket populär – men dyrast.
+2024-11-22,Classic Malts,whisky,Oban 14,,Skottland,Highlands,14,43,,699,700,https://www.systembolaget.se/produkt/sprit/oban-46701/,
+2025-02-15,Islay,whisky,Ardbeg Uigeadail,,Skottland,Islay,,54.2,,719,700,https://www.systembolaget.se/produkt/sprit/ardbeg-1040701/,Mycket populär – och finns på Systemet!
+2025-02-15,Islay,whisky,Kilchoman Port Cask Matured,,Skottland,Islay,,,,,,,Finns inte på Systembolaget.
+2025-02-15,Islay,whisky,Laphroaig Cask Strength 2017,,Skottland,Islay,,,,,,,Finns inte på Systembolaget.
+2025-02-15,Islay,whisky,Octomore 07.2,Bruichladdich,Skottland,Islay,,,,,,,Finns inte på Systembolaget.
+2025-03-14,Japan,whisky,Nikka From the Barrel,Nikka,Japan,,,51.4,,479,500,https://www.systembolaget.se/produkt/sprit/nikka-55102/,
+2025-03-14,Japan,whisky,Hibiki Japanese Harmony,Suntory,Japan,,,,,,,,Finns inte på Systembolaget.
+2025-03-14,Japan,whisky,Ichiro's Malt Mizunara Wood,Chichibu,Japan,,,46.5,,1399,700,https://www.systembolaget.se/produkt/sprit/ichiro-s-malt-4091301/,En god tvåa – och den går att beställa!
+2025-03-14,Japan,whisky,Yamazaki 12,Suntory,Japan,,12,,Vinnare,,,,Slutsåld på Systembolaget.
+2025-05-09,Irland,whisky,Redbreast 12 Cask Strength,Midleton,Irland,,12,,,,,,Finns inte längre på Systembolaget.
+2025-05-09,Irland,whisky,Connemara Peated 12,Cooley,Irland,,12,40,,699,700,https://www.systembolaget.se/produkt/sprit/connemara-8495401/,
+2025-05-09,Irland,whisky,Glendalough Double Barrel Cask Strength,,Irland,,,61.3,,899,700,https://www.systembolaget.se/produkt/sprit/glendalough-8475901/,
+2025-05-09,Irland,whisky,Fercullen 21 PX Oloroso,Powerscourt,Irland,,21,46,Vinnare,1999,700,https://www.systembolaget.se/produkt/sprit/fercullen-8561601/,
+2025-10-17,Rom,rom,Planteray 20th Anniversary XO,,Barbados,,,40,,559,700,https://www.systembolaget.se/produkt/sprit/planteray-50901/,
+2025-10-17,Rom,rom,Ron Zacapa XO,,Guatemala,,,,,,,,Finns inte på Systembolaget.
+2025-10-17,Rom,rom,J. Bally Cuvée Art Déco Nr 1,,Martinique,,,42,,1399,700,https://www.systembolaget.se/produkt/sprit/j-bally-cuvee-9123801/,
+2025-10-17,Rom,rom,Agitator Chestnut Reserve Rum,Agitator,Sverige,,,40,Vinnare,399,700,https://www.systembolaget.se/produkt/sprit/agitator-8413601/,
+2025-11-21,GlenAllachie,whisky,GlenAllachie 12,,Skottland,Speyside,12,46,,579,700,https://www.systembolaget.se/produkt/sprit/glenallachie-8180101/,
+2025-11-21,GlenAllachie,whisky,GlenAllachie 15,,Skottland,Speyside,15,46,Vinnare,749,700,https://www.systembolaget.se/produkt/sprit/glenallachie-8041001/,
+2025-11-21,GlenAllachie,whisky,GlenAllachie 18,,Skottland,Speyside,18,46,,1499,700,https://www.systembolaget.se/produkt/sprit/the-glenallachie-8246301/,
+2025-11-21,GlenAllachie,whisky,GlenAllachie The Octave 14,,Skottland,Speyside,14,55.1,,1549,700,https://www.systembolaget.se/produkt/sprit/glenallachie-4210301/,
+2026-02-06,Indien,whisky,Kamet Single Malt,,Indien,,,46,,601,700,https://www.systembolaget.se/produkt/sprit/kamet-5390501/,Populär och prisvärd.
+2026-02-06,Indien,whisky,Rampur Asava,,Indien,,,45,,801,700,https://www.systembolaget.se/produkt/sprit/rampur-8542501/,Populär och prisvärd.
+2026-02-06,Indien,whisky,Paul John Oloroso Select Cask,,Indien,Goa,,,Vinnare,,,,Finns inte på Systembolaget.
+2026-02-06,Indien,whisky,Amrut Peated Indian Single Malt,,Indien,,,46,,769,700,https://www.systembolaget.se/produkt/sprit/amrut-8551601/,Populär och prisvärd.
+2026-03-13,Balvenie,whisky,The Balvenie DoubleWood 12,,Skottland,Speyside,12,40,,639,700,https://www.systembolaget.se/produkt/sprit/the-balvenie-1047701/,
+2026-03-13,Balvenie,whisky,The Balvenie Caribbean Cask 14,,Skottland,Speyside,14,43,,995,700,https://www.systembolaget.se/produkt/sprit/the-balvenie-8528801/,
+2026-03-13,Balvenie,whisky,The Balvenie Peat Week 14,,Skottland,Speyside,14,48.3,Vinnare med hänsyn till pris,849,700,https://www.systembolaget.se/produkt/sprit/balvenie-422051/,
+2026-03-13,Balvenie,whisky,The Balvenie PortWood 21,,Skottland,Speyside,21,40,Vinnare utan hänsyn till pris,2990,700,https://www.systembolaget.se/produkt/sprit/the-balvenie-5082401/,
+2026-05-08,Gin,gin,Bareksten Botanical Gin,,Norge,,,46,,359,500,https://www.systembolaget.se/produkt/sprit/bareksten-8254601/,
+2026-05-08,Gin,gin,Hernö Juniper Cask Gin,Hernö,Sverige,Ångermanland,,47,,540,500,https://www.systembolaget.se/produkt/sprit/herno-3026102/,
+2026-05-08,Gin,gin,Ógin Nature,,,,,41,,754,700,https://www.systembolaget.se/produkt/sprit/ogin-3230601/,
+2026-05-08,Gin,gin,Smygha Bränneri Sjörök Navy Strength Gin,Smygha Bränneri,,,,58,Vinnare,453,500,https://www.systembolaget.se/produkt/sprit/smugha-branneri-3245502/,
+2026-05-08,Gin,gin,Le Tribute Gin,,Spanien,,,43,,698,700,https://www.systembolaget.se/produkt/sprit/le-tribute-gin-5160001/,
+2026-09-18,Campbeltown,whisky,Kilkerran 12,Glengyle,Skottland,Campbeltown,12,46,,,,,"Frisk och balanserad, lätt rökig. 70 % bourbonfat, 30 % sherryfat."
+2026-09-18,Campbeltown,whisky,Springbank 15,Springbank,Skottland,Campbeltown,15,46,Vinnare,,,,"Mörka frukter, kola, läder och den berömda ”Springbank-funken”."
+2026-09-18,Campbeltown,whisky,Glen Scotia Victoriana,Glen Scotia,Skottland,Campbeltown,,54.2,,,,,"Fatstyrka, slutlagrad på hårt kolade ekfat. Crème brûlée och saltkaramell."
+2026-09-18,Campbeltown,whisky,Longrow Peated,Springbank,Skottland,Campbeltown,,46,,,,,Kraftfull lägereld – men krämig och balanserad i munnen.
+2026-10-16,Islay,whisky,Elements of Islay Bourbon Cask,Elixir Distillers,Skottland,Islay,,54.5,,,,,Blended malt från flera Islay-destillerier.
+2026-10-16,Islay,whisky,Finlaggan Batch Strength,The Vintage Malt Whisky Co.,Skottland,Islay,,50,,,,,Single malt från ett hemligt Islay-destilleri.
+2026-10-16,Islay,whisky,Elements of Islay Sherry Cask,Elixir Distillers,Skottland,Islay,,54.5,,,,,
+2026-10-16,Islay,whisky,Elements of Islay Fireside,Elixir Distillers,Skottland,Islay,,54.5,Vinnare,,,,
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Solera Batch 04,High Coast,Sverige,Ångermanland,,52.5,,,,,
+2026-11-20,High Coast (besök från destilleriet),whisky,The Great High Coast,High Coast,Sverige,Ångermanland,8,50.3,Vinnare,,,,"Orökt, lagrad hela tiden på 1st fill olorosofat."
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast 15 Special Release 2026,High Coast,Sverige,Ångermanland,15,51.5,,,,,"Rökig, nio first fill-bourbonfat från Heaven Hill och Maker's Mark."
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Mountains 01,High Coast,Sverige,Ångermanland,,51,,,,,PX-sherry- och bourbonfat.
