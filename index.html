@@ -87,6 +87,7 @@
     padding: .1rem .5rem; border-radius: 4px; background: var(--line); color: var(--muted);
   }
   .tag.vinst { background: var(--accent); color: #1b1410; font-weight: 600; }
+  .tag.status { background: #5a2a22; color: #f3d2c7; }
   .pris { font-family: system-ui, sans-serif; font-weight: 600; color: var(--text); }
   .kommentar { margin: .25rem 0 0; font-style: italic; color: #e2d3bf; }
   .card a {
@@ -129,7 +130,7 @@
   <div id="lista"></div>
 </main>
 
-<footer>Priser från Systembolaget, hämtade 13 december 2026. Aktuellt pris och sortiment kan ha ändrats – se länken på varje flaska.</footer>
+<footer>Priser och status från Systembolaget, hämtade 13 december 2026. Aktuellt pris och sortiment kan ha ändrats – se länken på varje flaska.</footer>
 
 <script>
   // ---- CSV-läsning (klarar både komma- och semikolonseparerat, t.ex. svensk Excel) ----
@@ -188,9 +189,10 @@
         <div class="tags">
           <span class="tag">${esc(typ)}</span>
           ${d.vinnare ? `<span class="tag vinst">★ ${esc(d.vinnare)}</span>` : ""}
+          ${d.status ? `<span class="tag status">${esc(d.status)}</span>` : ""}
         </div>
         ${fakta ? `<div class="meta">${fakta}</div>` : ""}
-        ${pris ? `<div class="pris">${esc(pris)}</div>` : ""}
+        ${pris ? `<div class="pris">${d.status === "Utgången" ? "Senaste pris " : ""}${esc(pris)}</div>` : ""}
         ${d.kommentar ? `<p class="kommentar">${esc(d.kommentar)}</p>` : ""}
         ${d.systembolaget ? `<a href="${esc(d.systembolaget)}" target="_blank" rel="noopener">Se på Systembolaget →</a>` : ""}
       </article>`;
