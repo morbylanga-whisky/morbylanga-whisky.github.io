@@ -40,15 +40,15 @@ datum,tema,typ,namn,destilleri,land,region,alder,abv,vinnare,pris,volym,systembo
 2026-05-08,Gin,gin,Ógin Nature,,,,,41,,754,700,https://www.systembolaget.se/produkt/sprit/ogin-3230601/,
 2026-05-08,Gin,gin,Smugha Bränneri Sjörök Navy Strength Gin,Smugha Bränneri,,,,58,Vinnare,453,500,https://www.systembolaget.se/produkt/sprit/smugha-branneri-3245502/,
 2026-05-08,Gin,gin,Le Tribute Gin,,Spanien,,,43,,698,700,https://www.systembolaget.se/produkt/sprit/le-tribute-gin-5160001/,
-2026-09-18,Campbeltown,whisky,Kilkerran 12,Glengyle,Skottland,Campbeltown,12,46,,,,,"Frisk och balanserad, lätt rökig. 70 % bourbonfat, 30 % sherryfat."
-2026-09-18,Campbeltown,whisky,Springbank 15,Springbank,Skottland,Campbeltown,15,46,Vinnare,,,,"Mörka frukter, kola, läder och den berömda ”Springbank-funken”."
-2026-09-18,Campbeltown,whisky,Glen Scotia Victoriana,Glen Scotia,Skottland,Campbeltown,,54.2,,,,,"Fatstyrka, slutlagrad på hårt kolade ekfat. Crème brûlée och saltkaramell."
-2026-09-18,Campbeltown,whisky,Longrow Peated,Springbank,Skottland,Campbeltown,,46,,,,,Kraftfull lägereld – men krämig och balanserad i munnen.
-2026-10-16,Islay,whisky,Elements of Islay Bourbon Cask,Elixir Distillers,Skottland,Islay,,54.5,,,,,Blended malt från flera Islay-destillerier.
-2026-10-16,Islay,whisky,Finlaggan Batch Strength,The Vintage Malt Whisky Co.,Skottland,Islay,,50,,,,,Single malt från ett hemligt Islay-destilleri.
-2026-10-16,Islay,whisky,Elements of Islay Sherry Cask,Elixir Distillers,Skottland,Islay,,54.5,,,,,
-2026-10-16,Islay,whisky,Elements of Islay Fireside,Elixir Distillers,Skottland,Islay,,54.5,Vinnare,,,,
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Solera Batch 04,High Coast,Sverige,Ångermanland,,52.5,,,,,
-2026-11-20,High Coast (besök från destilleriet),whisky,The Great High Coast,High Coast,Sverige,Ångermanland,8,50.3,Vinnare,,,,"Orökt, lagrad hela tiden på 1st fill olorosofat."
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast 15 Special Release 2026,High Coast,Sverige,Ångermanland,15,51.5,,,,,"Rökig, nio first fill-bourbonfat från Heaven Hill och Maker's Mark."
-2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Mountains 01,High Coast,Sverige,Ångermanland,,51,,,,,PX-sherry- och bourbonfat.
+2026-09-18,Campbeltown,whisky,Kilkerran 12,Glengyle,Skottland,Campbeltown,12,46,,700,700,https://www.systembolaget.se/produkt/sprit/kilkerran-8180001/,"Frisk och balanserad, lätt rökig. 70 % bourbonfat, 30 % sherryfat."
+2026-09-18,Campbeltown,whisky,Springbank 15,Springbank,Skottland,Campbeltown,15,46,Vinnare,975,700,https://www.systembolaget.se/produkt/sprit/springbank-4222601/,"Mörka frukter, kola, läder och den berömda ”Springbank-funken”."
+2026-09-18,Campbeltown,whisky,Glen Scotia Victoriana,Glen Scotia,Skottland,Campbeltown,,54.2,,899,700,https://www.systembolaget.se/produkt/sprit/victoriana-4025701/,"Fatstyrka, slutlagrad på hårt kolade ekfat. Crème brûlée och saltkaramell."
+2026-09-18,Campbeltown,whisky,Longrow Peated,Springbank,Skottland,Campbeltown,,46,,649,700,https://www.systembolaget.se/produkt/sprit/longrow-peated-9211301/,Kraftfull lägereld – men krämig och balanserad i munnen.
+2026-10-16,Islay,whisky,Elements of Islay Bourbon Cask,Elixir Distillers,Skottland,Islay,,54.5,,846,700,https://www.systembolaget.se/produkt/sprit/elements-of-islay-5912801/,Blended malt från flera Islay-destillerier.
+2026-10-16,Islay,whisky,Finlaggan Batch Strength,The Vintage Malt Whisky Co.,Skottland,Islay,,50,,405,700,https://www.systembolaget.se/produkt/sprit/finlaggan-batch-strength-islay-single-malt-51801/,Single malt från ett hemligt Islay-destilleri.
+2026-10-16,Islay,whisky,Elements of Islay Sherry Cask,Elixir Distillers,Skottland,Islay,,54.5,,1001,700,https://www.systembolaget.se/produkt/sprit/elements-of-islay-5909101/,
+2026-10-16,Islay,whisky,Elements of Islay Fireside,Elixir Distillers,Skottland,Islay,,54.5,Vinnare,1172,700,https://www.systembolaget.se/produkt/sprit/elements-of-islay-8404201/,
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Solera Batch 04,High Coast,Sverige,Ångermanland,,52.5,,,,,Batch 04 finns inte på Systembolaget.
+2026-11-20,High Coast (besök från destilleriet),whisky,The Great High Coast,High Coast,Sverige,Ångermanland,8,50.3,Vinnare,995,700,https://www.systembolaget.se/produkt/sprit/the-great-high-coast-8325801/,"Orökt, lagrad hela tiden på 1st fill olorosofat."
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast 15 Special Release 2026,High Coast,Sverige,Ångermanland,15,51.5,,1395,700,https://www.systembolaget.se/produkt/sprit/high-coast-8205201/,"Rökig, nio first fill-bourbonfat från Heaven Hill och Maker's Mark. Utgången på Systembolaget."
+2026-11-20,High Coast (besök från destilleriet),whisky,High Coast Mountains 01,High Coast,Sverige,Ångermanland,,51,,799,500,https://www.systembolaget.se/produkt/sprit/high-coast-4162302/,PX-sherry- och bourbonfat.
